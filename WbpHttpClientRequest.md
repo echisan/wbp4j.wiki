@@ -1,3 +1,9 @@
+这是最早时候用HttpClient去实现`WbpHttpRequest`接口的类    
+后面为了减少依赖而去掉了，实际上应该也能用的，不过需要修改点东西  
+如果要设计成线程安全的，hearder那个地方应该修改一下   
+这里主要有这个东西主要是当时想当个备份而已
+
+```java
 package cn.echisan.wbp4j.http;
 
 import org.apache.http.Header;
@@ -160,3 +166,4 @@ public class WbpHttpClientRequest implements WbpHttpRequest {
     }
 }
 
+```
